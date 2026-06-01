@@ -1,16 +1,71 @@
-## Hi there 👋
+# Hi, I'm Aniket Aggarwal 👋
 
-<!--
-**aniketaggarwal/aniketaggarwal** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Computer Science Engineering Student
 
-Here are some ideas to get you started:
+I'm a CSE student passionate about software development, AI, mobile applications, and open-source software.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Currently focused on:
+
+- 📱 Mobile App Development
+- 🤖 Artificial Intelligence
+- 💻 Full Stack Development
+- 🌐 Open Source Contributions
+- 🚀 Building Real-World Projects
+
+---
+
+## Tech Stack
+
+### Languages
+
+- JavaScript
+- TypeScript
+- Python
+- C++
+
+### Tools & Technologies
+
+- React
+- Node.js
+- Git & GitHub
+- Firebase
+- MongoDB
+
+---
+
+## Current Goals (2026)
+
+- Contribute regularly to Open Source
+- Build and publish mobile applications
+- Improve Data Structures & Algorithms
+- Learn advanced backend development
+- Explore AI and Machine Learning
+
+---
+
+## Featured Projects
+
+### AI Chatbot
+An intelligent chatbot project built using JavaScript.
+
+### FastInn OS
+A TypeScript-based project focused on modern software development practices.
+
+### MyDebutFlame
+A personal project exploring full-stack development concepts.
+
+---
+
+## GitHub Stats
+
+GitHub Stats
+
+Top Languages
+
+---
+
+## Let's Connect
+
+📧 aniket16july@gmail.com
+
+⭐ Always interested in learning, collaborating, and building meaningful software.
